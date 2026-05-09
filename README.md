@@ -25,7 +25,7 @@ This project is a comprehensive, modern, and user-friendly desktop automation sy
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/RentACar-Automation.git
+git clone https://github.com/nydroN/RentACar-Automation.git
 ```
 
 ### 2. Database Setup
